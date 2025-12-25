@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Vente de Chapeaux</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f7f7f7;
+        }
+        header {
+            background: #000;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        .container {
+            padding: 30px;
+        }
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+        .card {
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            text-align: center;
+        }
+        .card img {
+            width: 100%;
+            border-radius: 8px;
+        }
+        .price {
+            font-weight: bold;
+            margin: 10px 0;
+        }
+        .btn {
+            display: inline-block;
+            padding: 10px 15px;
+            background: #25D366;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Chapeaux Élégants</h1>
+    <p>Chapeau homme & chapeau femme – Style et qualité</p>
+</header>
+
+<div class="container">
+    <h2>Nos Chapeaux</h2>
+
+    <div class="products">
+
+        <div class="card">
+            <img src="https://via.placeholder.com/300x200" alt="Chapeau Homme">
+            <h3>Chapeau Fedora Homme</h3>
+            <p class="price">49 DT</p>
+            <a class="btn" href="https://wa.me/216XXXXXXXX">Commander</a>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/300x200" alt="Chapeau Femme">
+            <h3>Chapeau Chic Femme</h3>
+            <p class="price">45 DT</p>
+            <a class="btn" href="https://wa.me/216XXXXXXXX">Commander</a>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/300x200" alt="Chapeau Mixte">
+            <h3>Chapeau Casual Mixte</h3>
+            <p class="price">35 DT</p>
+            <a class="btn" href="https://wa.me/216XXXXXXXX">Commander</a>
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>
